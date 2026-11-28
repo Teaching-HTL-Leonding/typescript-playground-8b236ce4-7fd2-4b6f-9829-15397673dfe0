@@ -1,7 +1,7 @@
 function setup() {
     createCanvas(400, 200);
-    let textAreaWidth: number = width / 2
-    let textAreaHeight: number = height / 4
+    let textAreaWidth: number = width / 2;
+    let textAreaHeight: number = height / 4;
     background("black");
     noStroke();
     fill("yellow");
@@ -29,7 +29,7 @@ function setup() {
     }
 
     fill("white")
-    text(message, width*0.5, height / 2)
+    text(message, width*0.5, height / 2);
 
 
 

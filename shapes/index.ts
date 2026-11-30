@@ -1,35 +1,24 @@
 function setup() {
-    createCanvas(650, 450);
+    createCanvas(600,450);
+    background(203,153,63);
+   
+    
+    }
 
-    background(156, 140, 86);
-    circle(width / 2, height * 0.5, 20);
-
-
-}
-const snap: number = height*0,05;
 function mouseMoved() {
-    constX: number = (mouseX / snap) * snap;
-    constY: number = (mouseY / snap) * snap;
+    const x : number = round(mouseX/snap)*snap;
+const y : number = round(mouseY/snap)*snap;
+fill("red");
+circle(mouseX,mouseY,smallerSide/20);
 }
-let colorhue: number = 0;
-let clickPositions: string = "0/0";
-let smallerside: number = min(mouseX, mouseY);
+
+
 
 function mouseClicked() {
-    clickPositions = `${clickPositions},${mouseX}/${mouseY}`;
-    text(clickPositions, 10, 10, 10 - 10)
+
 
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
+let snap: number= 40;
+const smallerSide: number = min(mouseX,mouseY);

@@ -13,9 +13,12 @@ circle(mouseX,mouseY,smallerSide/20);
 colourHue=(colourHue+5)%365
 }
 
+let clickPositions: string="0/0"
 
 
 function mouseClicked() {
+    clickPositions= `${clickPositions},${mouseX}/${mouseY}`
+    text(clickPositions,width/10,height/20);
 
 
 }

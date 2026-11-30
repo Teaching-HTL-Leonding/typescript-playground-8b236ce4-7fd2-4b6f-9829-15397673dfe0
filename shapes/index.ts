@@ -10,6 +10,7 @@ function mouseMoved() {
 const y : number = round(mouseY/snap)*snap;
 fill("red");
 circle(mouseX,mouseY,smallerSide/20);
+colourHue=(colourHue+5)%365
 }
 
 
@@ -22,3 +23,4 @@ function mouseClicked() {
 
 let snap: number= 40;
 const smallerSide: number = min(mouseX,mouseY);
+let colourHue = 2;

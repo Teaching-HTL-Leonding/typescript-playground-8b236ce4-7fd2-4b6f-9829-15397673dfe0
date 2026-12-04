@@ -21,33 +21,46 @@ function mouseClicked() {
     textSize(90);
     if (isLeft) {
         if (isTop) {
-
+            text("👼", 0, 0, width / 3, height / 3)
         } else if (isBottom) {
-
+            text("👼", 0, height / 3 * 2, width / 3, height / 3);
         } else {
+            text("👼", 0, height / 3, width / 3, height / 3);
 
+        }
+    }
+
+    else if (isRight) {
+        if (isTop) {
+            text("👼", width / 3 * 2, 0, width / 3, height / 3);
+        } else if (isBottom) {
+            text("👼", width * 2 / 3, height / 3 * 2, width / 3, height / 3);
+        } else {
+            text("👼", width / 3 * 2, height / 3, width / 3, height / 3);
         }
 
 
-        if (isRight) {
-            if (isTop) {
-
-            }else if (isBottom) {
-
-            } else {
-
-            }
-
-
-
+    } else {
+        if (isTop) {
+            text("👼", width / 3, 0, width / 3, height / 3);
+        } else if (isBottom) {
+            text("👼", width / 3, height / 3 * 2, width / 3, height / 3);
+        } else {
+            text("👼", width / 3, height / 3, width / 3, height / 3);
 
         }
-
-
-        text("⛈️", 0, 0, width / 3, height / 3);
 
     }
+
+
+
+
+
+
+
+
 }
+
 
 /*else if (isTop) {
     text("⛈️", 0, height / 3, width / 3, height / 3);
@@ -68,6 +81,282 @@ text("⛈️"height/3*2,height/3,width/3*2,height)
 }
 else if (isLeft){
 text("⛈️"height/3,)}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

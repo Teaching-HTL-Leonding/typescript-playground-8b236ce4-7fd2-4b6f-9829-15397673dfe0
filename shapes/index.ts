@@ -18,6 +18,12 @@ function mouseClicked () {
     const isTop: boolean =mouseY<height/3
     const isBottom:boolean=mouseY>height/3*2
 
-console.log(isLeft,isRight,isTop,isBottom);
+    textSize(90);
+    if (isLeft) {
 
-}
+        if(isTop){
+            text("⛈️",30,30,width/3,height/3)
+        }
+    }
+
+} 

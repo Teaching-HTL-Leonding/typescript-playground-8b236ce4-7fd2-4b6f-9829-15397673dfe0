@@ -6,11 +6,12 @@ function setup() {
 }
 
 function mouseMoved() {
-    fill (mouseX,mouseY,100)
-    rect(width,height/2,width,height/2)
+    fill (mouseX,mouseY,100);
+    rect(0,0,width,height/2);
 }
 
 function mouseClicked() {
-    
-    text(`H:${mouseX},S:${mouseY},B:100`,0,height*0.9)
+    background("blue");
+    fill("black")
+    text(`H:${mouseX},S:${mouseY},B:100`,0,height*0.9);
 }

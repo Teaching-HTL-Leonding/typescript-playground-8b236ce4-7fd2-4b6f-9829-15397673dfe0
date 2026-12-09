@@ -16,8 +16,7 @@ function setup() {
 
 let message: string;
 function mouseClicked() {
-    fill("black")
-    rect(width * 0.75 / 2, height * 0.75 / 2, width / 4, height / 4)
+  
      if (mouseX < width / 2) {
         message = "red";
     } else if (mouseX > width / 2) {
@@ -28,6 +27,10 @@ function mouseClicked() {
     } else if (mouseY > height / 2) {
         message = "yellow";
     }
+
+
+      fill("black")
+    rect(width * 0.75 / 2, height * 0.75 / 2, width / 4, height / 4)
 
     fill("white");
     textAlign(CENTER, CENTER);

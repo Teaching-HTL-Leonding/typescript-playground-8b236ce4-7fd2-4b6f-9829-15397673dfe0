@@ -1,6 +1,6 @@
 function setup() {
     createCanvas(360,200);
-    background(255);
+    background(0);
 }
 
 function mouseMoved() {
@@ -10,7 +10,8 @@ function mouseMoved() {
 }
 
 function mouseClicked() {
-    background("white")
-    fill(0);
+    colorMode(RGB);
+    background(0);
+    fill(255);
     text(`H:${mouseX}S:100,B:${mouseY}`,width*0.1,height*0.9);
 }

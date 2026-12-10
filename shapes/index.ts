@@ -1,56 +1,40 @@
+
+
+
+
 function setup() {
     createCanvas(600, 450);
-    background(0, 0, 0);
-
-    stroke("yellow");
-    strokeWeight(2);
-    line(0, height / 3, width, height / 3);
-    line(0, height / 3 * 2, width, height / 3 * 2);
-    line(width / 3, height, width / 3, 0);
-    line(width / 3 * 2, height, width / 3 * 2, 0);
+    let smallerSide = min(height, width);
+    background(255);
+    noStroke();
+    fill("red");
+    rect(0, 0, width / 3, height);
+    fill("green");
+    rect(width / 3, 0, width / 3, height);
+    fill("blue")
+    rect(width / 3 * 2, 0, width / 3, height);
+    textSize(smallerSide / 5)
     textAlign(CENTER, CENTER);
+    text("✂️", width / 3 / 2, height / 3);
+    text("🪨", width / 2, height / 3);
+    text("📄", width / 3 * 2.5, height / 3);
 }
+let playerChoice = "0/0";
+let message: string = "0/0";
 function mouseClicked() {
-    const isLeft: boolean = mouseX < width / 3;
-    const isRight: boolean = mouseX > width / 3 * 2;
-
-
-    const isTop: boolean = mouseY < height / 3;
-    const isBottom: boolean = mouseY > height / 3 * 2;
-
-    textSize(90);
-    if (isLeft) {
-        if (isTop) {
-            text("👼", 0, 0, width / 3, height / 3)
-        } else if (isBottom) {
-            text("👼", 0, height / 3 * 2, width / 3, height / 3);
-        } else {
-            text("👼", 0, height / 3, width / 3, height / 3);
-
-        }
+    fill(255);
+    rect(0, height * 0.8, width, height * 0.2);
+    if (mouseX < width / 3) {
+        playerChoice = "✂️";
+    } else if (mouseX > width / 3) {
+        playerChoice = "🪨";
+    }else{
+    playerChoice="📄";
     }
-
-    else if (isRight) {
-        if (isTop) {
-            text("👼", width / 3 * 2, 0, width / 3, height / 3);
-        } else if (isBottom) {
-            text("👼", width * 2 / 3, height / 3 * 2, width / 3, height / 3);
-        } else {
-            text("👼", width / 3 * 2, height / 3, width / 3, height / 3);
-        }
-
-
-    } else {
-        if (isTop) {
-            text("👼", width / 3, 0, width / 3, height / 3);
-        } else if (isBottom) {
-            text("👼", width / 3, height / 3 * 2, width / 3, height / 3);
-        } else {
-            text("👼", width / 3, height / 3, width / 3, height / 3);
-
-        }
-
-    }
+    
+    
+    
+    text(playerChoice,width*0.5,height*0.9);
 
 
 
@@ -60,317 +44,6 @@ function mouseClicked() {
 
 
 }
-
-
-/*else if (isTop) {
-    text("⛈️", 0, height / 3, width / 3, height / 3);
- 
-
-
-
-
-
-
-
-/*if(isTop){
-    text("⛈️",0,0,width/3,height/3);
-} else if(isBottom){
-text("⛈️"0, height/3*2,width/3*height/3*2);
-} else if (isRight){
-text("⛈️"height/3*2,height/3,width/3*2,height)
-}
-else if (isLeft){
-text("⛈️"height/3,)}*/
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

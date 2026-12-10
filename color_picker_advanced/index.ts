@@ -1,17 +1,16 @@
 function setup() {
     createCanvas(360,200);
-    colorMode(HSB);
-    background("blue");
-
+    background(255);
 }
 
 function mouseMoved() {
-    fill (mouseX,mouseY,100);
+    colorMode(HSB);
+        fill(mouseX,100,mouseY);
     rect(0,0,width,height/2);
 }
 
 function mouseClicked() {
-    background("blue");
-    fill("black")
-    text(`H:${mouseX},S:${mouseY},B:100`,0,height*0.9);
+    background("white")
+    fill(0);
+    text(`H:${mouseX}S:100,B:${mouseY}`,width*0.1,height*0.9);
 }

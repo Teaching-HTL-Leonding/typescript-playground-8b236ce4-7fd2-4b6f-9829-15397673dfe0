@@ -1,31 +1,16 @@
 function setup() {
-createCanvas(400,200);
+    createCanvas(400, 200);
     background("black");
     angleMode(DEGREES);
 }
 
 function mouseMoved() {
     background("black");
-    noFill();
-    stroke("white");
-
-    ellipse(abs(width*0.5),abs(height*0.5) ,mouseX, mouseY);
-}
-
-noFill();
-background("black");
 stroke("white");
-rect(abs(width * 0.25), abs(height / 4), mouseX, mouseY)
+noFill();
+rect(0,0,mouseX,mouseY,abs(width/5));
+textAlign(RIGHT);
+text(`Area:${mouseX}/${mouseY}`,width/2,height*0.9);
 
 
-function mouseClicked() {
-    fill("white")
-    text(`area:${mouseX},${mouseY}`, 0, height * 0.9);
 }
-
-
-
-
-
-
-

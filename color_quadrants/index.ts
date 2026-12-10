@@ -1,41 +1,54 @@
 function setup() {
-    createCanvas(400, 200);
+    createCanvas(600, 450);
     background("black");
     noStroke();
+
     fill("blue");
-    rect(0, 0, width / 2, height / 2);
-    fill("orange")
-    rect(width / 2, 0, width / 2, height / 2);
+    rect(0,0,width/2,height/2);
     fill("red");
-    rect(0, height / 2, width / 2, height / 2);
-    fill("yellow")
-    rect(width / 2, height / 2, width / 2, height / 2);
+    rect(width/2,0,width/2,height/2);
+    fill("green");
+    rect(0,height/2,width/2,height/2);
+    fill("yellow");
+    rect(width/2,height/2,width/2,height/2);
+
 
 }
+let message:string
 
-
-let message: string;
 function mouseClicked() {
-  
-     if (mouseX < width / 2) {
-        message = "red";
-    } else if (mouseX > width / 2) {
-        message = "orange";
-    }
-    else if (mouseY < height / 2) {
-        message = "orange";
-    } else if (mouseY > height / 2) {
-        message = "yellow";
-    }
+fill("black");
+rect(width*0.75/2,height/2*0.75,width/4,height/4);
 
+if (mouseX<width/2){
+    message="blue"
+}
 
-      fill("black")
-    rect(width * 0.75 / 2, height * 0.75 / 2, width / 4, height / 4)
+else if (mouseX>width/2){
+    message="red";
+}
+
+else if (mouseY<height/2){
+    message="green";
+}
+    
+
+    else if (mouseY>height/2){
+        message="yellow";
+    }
 
     fill("white");
-    textAlign(CENTER, CENTER);
-    text(message, width / 2, height / 2);
+textAlign(CENTER,CENTER);
+
+text(message,width/2,height/2,50,50)
+
 }
+
+
+
+
+
+
 
 
 

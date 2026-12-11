@@ -34,37 +34,33 @@ function mouseClicked() {
     if (firstChoice === "") {
         if (mouseX < width / 3) {
             firstChoice = "🪨";
+        } if (mouseX > width / 3 * 2) {
+            secoundChoice = "📄";
+        } else if (mouseX > width / 3 && mouseX < width / 3 * 2) {
+            secoundChoice = "✂️";
         }
-        else if (mouseX > width / 3 && mouseX < width / 3 * 2) {
-            firstChoice = "✂️";
-        } else {
-            firstChoice = "🪨";
+    }
+
+
+
+    else {
+        if (mouseX < width / 3) {
+            secoundChoice = "🪨";
+        } else if (mouseX > width / 3 * 2) {
+            secoundChoice = "📄";
         }
-    } else if {
-        secoundChoice="✂️"
-    } else if {
-        secoundChoice="🪨"
-    }else {
-     secoundChoice = "📄"
+        else {
+            secoundChoice = "✂️"
+        }
+
+
+
+
     }
 
     textSize(height * 0.1);
-    text(firstChoice, width / 2, height * 0.9);
-    text(`${firstChoice}`, width / 2, height * 0.9);
-    save(firstChoice);
-
-
-    if (mouseX < width / 3) {
-        secoundChoice = "🪨";
-    } else if (mouseX > width / 3 && mouseX < width / 3 * 2) {
-        secoundChoice = "✂️";
-    } else {
-        secoundChoice = "📄";
-    }
-
-    textSize(height * 0.1);
-    text(secoundChoice, width / 2, height * 0.9);
-
+    text(`${firstChoice},${secoundChoice}`,width/2,height*0.9);
+}
 
 
 

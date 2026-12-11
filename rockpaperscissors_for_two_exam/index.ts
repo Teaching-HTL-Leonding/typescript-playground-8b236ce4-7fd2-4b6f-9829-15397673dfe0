@@ -3,8 +3,8 @@
 let firstChoice: string = "";
 
 function setup() {
-     createCanvas(600, 450);
-     let smallerSide=min(height,width);
+    createCanvas(600, 450);
+    let smallerSide = min(height, width);
     background("white");
     noStroke();
     textAlign(CENTER, CENTER);
@@ -14,14 +14,20 @@ function setup() {
     fill("blue");
     rect(width / 3, 0, width / 3, height);
     fill("red");
-    rect(width/3*2,0,width/3,height);
+    rect(width / 3 * 2, 0, width / 3, height);
 
-    textSize(smallerSide/3)
+    textSize(smallerSide / 3);
 
-    text("")
+    text("🪨", width / 6, height / 3);
+    text("✂️", width * 0.5, height / 3);
+    text("📄", width / 3 * 2.5, height * 0.3);
 
 }
 
 function mouseClicked() {
-    // <<< Add mouse click handling code here
+    fill(0);
+    rect(0, height * 0.8, width,height+0.2);
+    
+
+    if(mouseX<)
 }

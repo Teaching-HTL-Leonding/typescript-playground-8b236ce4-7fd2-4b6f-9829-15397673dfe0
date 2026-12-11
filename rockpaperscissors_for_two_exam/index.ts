@@ -35,27 +35,18 @@ function mouseClicked() {
         if (mouseX < width / 3) {
             firstChoice = "🪨";
         }
-        
-        
-        
-        
-        
-         else if (mouseX > width / 3 && mouseX < width / 3 * 2) {
+        else if (mouseX > width / 3 && mouseX < width / 3 * 2) {
             firstChoice = "✂️";
         } else {
-            firstChoice = "📄";
+            firstChoice = "🪨";
         }
-    } else if (mouseX<width/3*2&&mouseY>width/3){
-           secoundChoice = "✂️"  
-   
-   
-   
-   
-    }else {(mouseX<width/3)
-        
-        secoundChoice = "🪨"
+    } else if {
+        secoundChoice="✂️"
+    } else if {
+        secoundChoice="🪨"
+    }else {
+     secoundChoice = "📄"
     }
-
 
     textSize(height * 0.1);
     text(firstChoice, width / 2, height * 0.9);

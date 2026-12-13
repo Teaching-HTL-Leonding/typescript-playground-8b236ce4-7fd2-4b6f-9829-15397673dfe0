@@ -24,13 +24,9 @@ function mouseClicked() {
     fill(0);
     rect(0, height * 0.8, width, height * 0.2);
 
-    /* textSize(20);
-     fill(255);
-     text("Player1 plays", width / 2, height * 0.9);*/
-
-    if (mouseX < width / 3) {
-        firstChoice = "🪨";
-        if (mouseX < width / 3) {
+    if (mouseX > width / 3 * 2) {
+        firstChoice = "✂️";
+        if (mouseX > width / 3 * 2) {
             message = "Unentschieden";
         }
         else if (mouseX > width / 3 && mouseX < width / 3 * 2) {
@@ -49,7 +45,7 @@ function mouseClicked() {
     }
 
 
-    else if (mouseX > width / 3 && mouseX < width / 3) {
+    else if (mouseX > width / 3 && mouseX < width / 3 * 2) {
         firstChoice = "📄";
 
         if (mouseX > width / 3 && mouseX < width / 3 * 2) {
@@ -88,9 +84,7 @@ function mouseClicked() {
         //Wenn Player1 Stein nimmt & Player2 Schere.
         //Ergebnis:Player1 gewinnt
         //Wenn Player1 Schere nimmt & Player2 Stein
-        textSize(20);
-        fill(255);
-        text(`${firstChoice},${message}`, width / 2, height * 0.9);
+     
 
 
     }
@@ -98,6 +92,9 @@ function mouseClicked() {
 
 
 
+        textSize(20);
+        fill(255);
+        text(`${firstChoice},${message}`, width / 2, height * 0.9);
 
 
 

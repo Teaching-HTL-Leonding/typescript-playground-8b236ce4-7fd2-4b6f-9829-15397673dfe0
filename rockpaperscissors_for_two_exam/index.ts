@@ -49,7 +49,7 @@ function mouseClicked() {
         firstChoice = "📄";
 
         if (mouseX > width / 3 && mouseX < width / 3 * 2) {
-            message = "unentschieden";
+            message = "Unentschieden";
         }
         else if (mouseX < width / 3) {
             message = "Player1 wins";

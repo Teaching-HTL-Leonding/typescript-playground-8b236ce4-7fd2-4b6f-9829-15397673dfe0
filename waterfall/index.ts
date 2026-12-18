@@ -46,15 +46,15 @@ function mouseClicked() {
             middleWater += 10;
         }
     }
-    else if (mouseX < 320 && mouseX > 270 && mouseY < 260 && mouseY > 210) {
+    else if (mouseX < 320 && mouseX > 270 && mouseY < 260 && mouseY > 180) {
         middleWater -= 10;
         bottomWater += 10;
     }
 
-
+    fill("black");
     text(upperWater, 60, 170);
     text(middleWater, 150, 300);
-    text(bottomWater, 280, 380);
+    text(bottomWater, 250, 380);
 
 }
 

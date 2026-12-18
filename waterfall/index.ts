@@ -1,6 +1,6 @@
 // <<< Declare your variables here
 let upperButton = 50;
-let upperWater: number = 50;
+let upperWater: number = 100;
 let middleWater: number = 100 - upperWater;
 let bottomWater: number = 100 - middleWater;
 function setup() {

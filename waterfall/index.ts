@@ -34,7 +34,7 @@ function mouseClicked() {
 
     fill("skyblue");
     rect(150, 250, 100, -middleWater);
-    rect(20, 85, 100, -upperWater);
+    rect(20, 70, 100, -upperWater);
     rect(280, 380, 100, -bottomWater);
 
 

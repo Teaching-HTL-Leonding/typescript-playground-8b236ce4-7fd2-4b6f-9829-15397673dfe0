@@ -1,45 +1,44 @@
+let patrik:number
+let papafrita :number
+let husshusshuss:number
+
 function setup() {
-    createCanvas(600, 450);
+    createCanvas(550, 450);
     background("black");
+   papafrita=floor(random(1,6));
+   patrik=min(width,height);
+   husshusshuss=patrik/10
     noStroke();
 
-    fill("blue");
-    rect(0,0,width/2,height/2);
-    fill("red");
-    rect(width/2,0,width/2,height/2);
-    fill("green");
-    rect(0,height/2,width/2,height/2);
-    fill("yellow");
-    rect(width/2,height/2,width/2,height/2);
+    // <<< Add your code here
 
+    noStroke();
+    fill("white");
+    if (papafrita===1){
+    circle(width/2,height/2,husshusshuss);
+    }else if (papafrita===2){
+        circle(width*0.75,height/2,husshusshuss);
+        circle(width*0.25,height/2,husshusshuss);
+    }else if(papafrita===3){
+        circle(width*0.25,height*0.75,husshusshuss);
+        circle(width*0.75,height*0.75,husshusshuss);
+        circle(width/2,height/4,husshusshuss);
+    }else if(papafrita===4){
+        circle(width*0.9,height*0.9,husshusshuss);
+        circle(width*0.1,height*0.9,husshusshuss);
+        circle(width*0.1,height*0.1,husshusshuss);
+        circle(width*0.9,height*0.1,husshusshuss);
+    }else if (papafrita===5){     
+        circle(width*0.9,height*0.1,husshusshuss);
+        circle(width*0.1,height*0.9,husshusshuss);
+        circle(width*0.1,height*0.1,husshusshuss);
+        circle(width*0.9,height*0.9,husshusshuss);
+        circle(width/2,height/2,husshusshuss);
 
-}
-let message:string
-
-function mouseClicked() {
-fill("black");
-rect(width*0.75/2,height/2*0.75,width/4,height/4);
-
-if (mouseX<width/2 && mouseY<height/2){
-    message="blue"
-}
-
-else if (mouseX>width/2&& mouseY<height/2){
-    message="red";
-}
-
-else if (mouseY>height/2 && mouseX<width/2){
-    message="green";
-}
-    
-
-    else if (mouseY>height/2 && mouseX>width/2){
-        message="yellow";
     }
 
-    fill("white");
-textAlign(CENTER,CENTER);
 
-text(message,width/2,height/2);
+
 
 }
+
